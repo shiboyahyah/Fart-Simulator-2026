@@ -1,0 +1,37 @@
+uploads = []
+
+[[generated]]
+id = "Px2YBOmXCyVmwVbw5I_zq"
+uri = "file://artifacts/fart-simulator/assets/images/icon.png"
+type = "image"
+title = "chicken app icon"
+
+[[generated]]
+id = "zOP7PZjwNHCYPbe2HTSpr"
+uri = "file://artifacts/fart-simulator/assets/images/chicken.png"
+type = "image"
+title = "clickable chicken character"
+
+[[generated]]
+id = "0EZaj7_vTTtskjE03ASmQ"
+uri = "file://artifacts/fart-simulator/assets/images/ogre.png"
+type = "image"
+title = "ogre transformation character"
+
+[[outputs]]
+id = "Y-O2h4KlgDximOhMb70uV"
+uri = "file://attached_assets/generated_audio/fart_toot.mp3"
+type = "audio"
+title = "sound_effect"
+
+[[outputs]]
+id = "FR_351PXwruNQG7vhD3k4"
+uri = "file://attached_assets/generated_audio/chicken_kakaa.mp3"
+type = "audio"
+title = "sound_effect"
+
+[[outputs]]
+id = "X3IC8_m7IWz8bdcE6YpJA"
+uri = "file://attached_assets/generated_audio/rebirth_chime.mp3"
+type = "audio"
+title = "sound_effect"

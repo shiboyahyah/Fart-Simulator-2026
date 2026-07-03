@@ -1,0 +1,27 @@
+kind = "mobile"
+previewPath = "/"
+title = "Fart Simulator"
+version = "1.0.0"
+id = "artifacts/fart-simulator"
+router = "expo-domain"
+
+[[integratedSkills]]
+name = "expo"
+version = "1.0.0"
+
+[[services]]
+ensurePreviewReachable = "/status"
+name = "expo"
+paths = [ "/" ]
+localPort = 19463
+
+[services.development]
+run = "pnpm --filter @workspace/fart-simulator run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/fart-simulator", "run", "build" ]
+run = [ "pnpm", "--filter", "@workspace/fart-simulator", "run", "serve" ]
+
+[services.env]
+PORT = "19463"
+BASE_PATH = "/"
